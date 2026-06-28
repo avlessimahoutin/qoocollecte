@@ -1,0 +1,2100 @@
+{
+    "id": "dominos_easy_001",
+    "domain": "Dominos",
+    "difficulty": "Facile",
+    "question": "Complétez la série de dominos si chaque valeur augmente de 1 à gauche et reste fixe à droite.",
+    "options": [
+        "2-3",
+        "3-3",
+        "4-3",
+        "5-3"
+    ],
+    "answer": "4-3",
+    "explanation": "La valeur gauche progresse de +1, la droite reste constante."
+},
+{
+    "id": "dominos_easy_002",
+    "domain": "Dominos",
+    "difficulty": "Facile",
+    "question": "Quelle valeur complète la série si les deux côtés augmentent de 2 à chaque étape ?",
+    "options": [
+        "2-4",
+        "3-5",
+        "4-6",
+        "5-7"
+    ],
+    "answer": "4-6",
+    "explanation": "Les deux côtés progressent de +2."
+},
+{
+    "id": "dominos_easy_003",
+    "domain": "Dominos",
+    "difficulty": "Facile",
+    "question": "Complétez la série si la valeur gauche diminue de 1 et la droite augmente de 1.",
+    "options": [
+        "5-2",
+        "4-3",
+        "3-4",
+        "2-5"
+    ],
+    "answer": "3-4",
+    "explanation": "Gauche -1, droite +1."
+},
+{
+    "id": "dominos_easy_004",
+    "domain": "Dominos",
+    "difficulty": "Facile",
+    "question": "Quelle valeur complète la série si les deux côtés alternent entre pair et impair ?",
+    "options": [
+        "2-5",
+        "3-4",
+        "4-5",
+        "5-6"
+    ],
+    "answer": "3-4",
+    "explanation": "Alternance pair/impair."
+},
+{
+    "id": "dominos_easy_005",
+    "domain": "Dominos",
+    "difficulty": "Facile",
+    "question": "Complétez la série si la somme des deux côtés augmente de 3 à chaque étape.",
+    "options": [
+        "2-4",
+        "3-5",
+        "4-6",
+        "5-7"
+    ],
+    "answer": "5-7",
+    "explanation": "Somme croissante de +3."
+},
+{
+    "id": "dominos_medium_006",
+    "domain": "Dominos",
+    "difficulty": "Moyen",
+    "question": "Quelle valeur complète la série si la différence entre les deux côtés reste constante à 2 ?",
+    "options": [
+        "2-4",
+        "3-5",
+        "4-6",
+        "5-7"
+    ],
+    "answer": "3-5",
+    "explanation": "Différence constante de 2."
+},
+{
+    "id": "dominos_medium_007",
+    "domain": "Dominos",
+    "difficulty": "Moyen",
+    "question": "Complétez la série si la valeur gauche suit une suite paire et la droite une suite impaire.",
+    "options": [
+        "2-3",
+        "4-5",
+        "6-7",
+        "8-9"
+    ],
+    "answer": "6-7",
+    "explanation": "Gauche paire, droite impaire."
+},
+{
+    "id": "dominos_medium_008",
+    "domain": "Dominos",
+    "difficulty": "Moyen",
+    "question": "Quelle valeur complète la série si les deux côtés alternent entre +1 et +2 ?",
+    "options": [
+        "2-3",
+        "3-5",
+        "4-6",
+        "5-7"
+    ],
+    "answer": "3-5",
+    "explanation": "Alternance +1 puis +2."
+},
+{
+    "id": "dominos_medium_009",
+    "domain": "Dominos",
+    "difficulty": "Moyen",
+    "question": "Complétez la série si la somme des deux côtés reste constante à 8.",
+    "options": [
+        "2-6",
+        "3-5",
+        "4-4",
+        "5-3"
+    ],
+    "answer": "4-4",
+    "explanation": "Somme constante de 8."
+},
+{
+    "id": "dominos_medium_010",
+    "domain": "Dominos",
+    "difficulty": "Moyen",
+    "question": "Quelle valeur complète la série si la valeur gauche double et la droite diminue de 1 ?",
+    "options": [
+        "2-5",
+        "4-4",
+        "8-3",
+        "16-2"
+    ],
+    "answer": "8-3",
+    "explanation": "Gauche ×2, droite -1."
+},
+{
+    "id": "dominos_hard_011",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les deux côtés suivent une suite de Fibonacci.",
+    "options": [
+        "1-1",
+        "2-3",
+        "3-5",
+        "5-8"
+    ],
+    "answer": "5-8",
+    "explanation": "Suite de Fibonacci appliquée aux deux côtés."
+},
+{
+    "id": "dominos_hard_012",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Quelle valeur complète la série si la valeur gauche est le carré de la droite ?",
+    "options": [
+        "1-1",
+        "4-2",
+        "9-3",
+        "16-4"
+    ],
+    "answer": "9-3",
+    "explanation": "Relation : gauche = droite²."
+},
+{
+    "id": "dominos_hard_013",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si la somme des deux côtés suit une suite arithmétique de raison 4.",
+    "options": [
+        "2-2",
+        "4-4",
+        "6-6",
+        "8-8"
+    ],
+    "answer": "6-6",
+    "explanation": "Somme croissante de +4."
+},
+{
+    "id": "dominos_hard_014",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Quelle valeur complète la série si la valeur gauche est toujours le double de la droite ?",
+    "options": [
+        "2-1",
+        "4-2",
+        "6-3",
+        "8-4"
+    ],
+    "answer": "6-3",
+    "explanation": "Relation : gauche = 2 × droite."
+},
+{
+    "id": "dominos_hard_015",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les deux côtés alternent entre multiplication par 2 et division par 2.",
+    "options": [
+        "2-4",
+        "4-2",
+        "8-4",
+        "16-8"
+    ],
+    "answer": "8-4",
+    "explanation": "Alternance ×2 puis ÷2."
+},
+{
+    "id": "dominos_hard_016",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Quelle valeur complète la série si la valeur gauche est un nombre premier et la droite un multiple de 3 ?",
+    "options": [
+        "2-3",
+        "3-6",
+        "5-9",
+        "7-12"
+    ],
+    "answer": "5-9",
+    "explanation": "Gauche premier, droite multiple de 3."
+},
+{
+    "id": "dominos_hard_017",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si la différence entre les deux côtés suit une suite croissante de +2.",
+    "options": [
+        "2-1",
+        "4-2",
+        "6-3",
+        "8-4"
+    ],
+    "answer": "6-3",
+    "explanation": "Différence croissante de +2."
+},
+{
+    "id": "dominos_hard_018",
+    "domain": "Dominos",
+    "difficulty": "Difficile",
+    "question": "Quelle valeur complète la série si la valeur gauche est impair et la droite pair ?",
+    "options": [
+        "1-2",
+        "3-4",
+        "5-6",
+        "7-8"
+    ],
+    "answer": "5-6",
+    "explanation": "Gauche impair, droite pair."
+},
+{
+    "id": "matrices_easy_001",
+    "domain": "Matrices",
+    "difficulty": "Facile",
+    "question": "Complétez la matrice : horizontalement un rond de plus et un carré de moins.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 2",
+    "explanation": "Chaque case ajoute un rond et enlève un carré."
+},
+{
+    "id": "matrices_easy_002",
+    "domain": "Matrices",
+    "difficulty": "Facile",
+    "question": "Quelle case complète la matrice si chaque ligne contient un triangle orienté différemment ?",
+    "options": [
+        "Case 1",
+        "Case 4",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 4",
+    "explanation": "Chaque orientation apparaît une seule fois par ligne."
+},
+{
+    "id": "matrices_easy_003",
+    "domain": "Matrices",
+    "difficulty": "Facile",
+    "question": "Complétez la matrice où chaque colonne contient un rond blanc, un rond gris et un rond noir.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 5",
+    "explanation": "Répartition verticale des couleurs."
+},
+{
+    "id": "matrices_easy_004",
+    "domain": "Matrices",
+    "difficulty": "Facile",
+    "question": "Quelle case complète la matrice si chaque ligne contient une forme avec un côté supplémentaire ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 6",
+    "explanation": "Transformation : ajout d’un côté à chaque étape."
+},
+{
+    "id": "matrices_easy_005",
+    "domain": "Matrices",
+    "difficulty": "Facile",
+    "question": "Complétez la matrice où chaque case est la superposition des deux précédentes.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 3",
+    "explanation": "Superposition horizontale des formes."
+},
+{
+    "id": "matrices_medium_006",
+    "domain": "Matrices",
+    "difficulty": "Moyen",
+    "question": "Quelle case complète la matrice si le triangle tourne d’un tiers de tour à chaque étape ?",
+    "options": [
+        "Case 1",
+        "Case 4",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 1",
+    "explanation": "Rotation du triangle à chaque étape."
+},
+{
+    "id": "matrices_medium_007",
+    "domain": "Matrices",
+    "difficulty": "Moyen",
+    "question": "Complétez la matrice où chaque ligne contient une forme avec un côté supplémentaire.",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 2",
+    "explanation": "Chaque ligne ajoute un côté à la forme."
+},
+{
+    "id": "matrices_medium_008",
+    "domain": "Matrices",
+    "difficulty": "Moyen",
+    "question": "Quelle case complète la matrice si chaque colonne contient une figure avec un nombre croissant de formes superposées ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 4",
+    "explanation": "Augmentation progressive du nombre de formes."
+},
+{
+    "id": "matrices_medium_009",
+    "domain": "Matrices",
+    "difficulty": "Moyen",
+    "question": "Complétez la matrice où chaque case est la différence des traits des deux cases précédentes.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 3",
+    "explanation": "Élimination des traits communs."
+},
+{
+    "id": "matrices_medium_010",
+    "domain": "Matrices",
+    "difficulty": "Moyen",
+    "question": "Quelle case complète la matrice si le rond blanc tourne dans le sens des aiguilles d’une montre et le rond gris en sens inverse ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 4",
+    "explanation": "Déplacement simultané en sens opposés."
+},
+{
+    "id": "matrices_hard_011",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Complétez la matrice où deux couleurs identiques superposées donnent blanc, deux différentes donnent noir.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 5",
+    "explanation": "Superposition avec transformation des couleurs."
+},
+{
+    "id": "matrices_hard_012",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Quelle case complète la matrice si chaque ligne contient une figure avec un nombre décroissant de côtés ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 6",
+    "explanation": "Réduction progressive du nombre de côtés."
+},
+{
+    "id": "matrices_hard_013",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Complétez la matrice où chaque case est la combinaison des deux précédentes avec inversion des couleurs.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 2",
+    "explanation": "Superposition avec inversion des couleurs."
+},
+{
+    "id": "matrices_hard_014",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Quelle case complète la matrice si chaque colonne contient une figure avec un nombre croissant de cercles concentriques ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 1",
+    "explanation": "Ajout progressif de cercles concentriques."
+},
+{
+    "id": "matrices_hard_015",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Complétez la matrice où chaque case est la symétrie verticale de la précédente.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 6",
+    "explanation": "Transformation par symétrie verticale."
+},
+{
+    "id": "matrices_hard_016",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Quelle case complète la matrice si chaque ligne contient une figure avec un nombre croissant de diagonales ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 2",
+    "explanation": "Ajout progressif de diagonales."
+},
+{
+    "id": "matrices_hard_017",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Complétez la matrice où chaque case est la rotation de la précédente de 90°.",
+    "options": [
+        "Case 2",
+        "Case 3",
+        "Case 5",
+        "Case 6"
+    ],
+    "answer": "Case 3",
+    "explanation": "Rotation successive de 90°."
+},
+{
+    "id": "matrices_hard_018",
+    "domain": "Matrices",
+    "difficulty": "Difficile",
+    "question": "Quelle case complète la matrice si chaque colonne contient une figure avec un nombre décroissant de formes superposées ?",
+    "options": [
+        "Case 1",
+        "Case 2",
+        "Case 4",
+        "Case 6"
+    ],
+    "answer": "Case 4",
+    "explanation": "Réduction progressive du nombre de formes."
+},
+{
+    "id": "cartes_easy_001",
+    "domain": "Cartes",
+    "difficulty": "Facile",
+    "question": "Quelle carte complète la série si les valeurs augmentent de 1 (2, 3, 4, …) ?",
+    "options": [
+        "5♠",
+        "6♠",
+        "7♠",
+        "8♠"
+    ],
+    "answer": "5♠",
+    "explanation": "Suite arithmétique simple des valeurs."
+},
+{
+    "id": "cartes_easy_002",
+    "domain": "Cartes",
+    "difficulty": "Facile",
+    "question": "Complétez la série si les couleurs alternent rouge/noir.",
+    "options": [
+        "♦",
+        "♣",
+        "♥",
+        "♠"
+    ],
+    "answer": "♦",
+    "explanation": "Alternance rouge/noir."
+},
+{
+    "id": "cartes_easy_003",
+    "domain": "Cartes",
+    "difficulty": "Facile",
+    "question": "Quelle carte complète la série si les figures suivent Valet, Dame, Roi ?",
+    "options": [
+        "Valet",
+        "Dame",
+        "Roi",
+        "As"
+    ],
+    "answer": "As",
+    "explanation": "Suite des figures jusqu’à l’As."
+},
+{
+    "id": "cartes_easy_004",
+    "domain": "Cartes",
+    "difficulty": "Facile",
+    "question": "Complétez la série si les cartes sont toutes des multiples de 3.",
+    "options": [
+        "3♣",
+        "6♣",
+        "9♣",
+        "12♣"
+    ],
+    "answer": "9♣",
+    "explanation": "Multiples de 3."
+},
+{
+    "id": "cartes_easy_005",
+    "domain": "Cartes",
+    "difficulty": "Facile",
+    "question": "Quelle carte complète la série si les valeurs sont toutes des nombres pairs ?",
+    "options": [
+        "2♦",
+        "4♦",
+        "6♦",
+        "8♦"
+    ],
+    "answer": "6♦",
+    "explanation": "Suite des nombres pairs."
+},
+{
+    "id": "cartes_medium_006",
+    "domain": "Cartes",
+    "difficulty": "Moyen",
+    "question": "Complétez la série si les cartes suivent une suite arithmétique de +2.",
+    "options": [
+        "2♠",
+        "4♠",
+        "6♠",
+        "8♠"
+    ],
+    "answer": "6♠",
+    "explanation": "Progression de +2."
+},
+{
+    "id": "cartes_medium_007",
+    "domain": "Cartes",
+    "difficulty": "Moyen",
+    "question": "Quelle carte complète la série si les couleurs suivent ♠, ♥, ♦, ♣ ?",
+    "options": [
+        "♠",
+        "♥",
+        "♦",
+        "♣"
+    ],
+    "answer": "♣",
+    "explanation": "Cycle des quatre couleurs."
+},
+{
+    "id": "cartes_medium_008",
+    "domain": "Cartes",
+    "difficulty": "Moyen",
+    "question": "Complétez la série si les cartes sont toutes des nombres premiers.",
+    "options": [
+        "2♠",
+        "3♠",
+        "5♠",
+        "7♠"
+    ],
+    "answer": "7♠",
+    "explanation": "Suite des nombres premiers."
+},
+{
+    "id": "cartes_medium_009",
+    "domain": "Cartes",
+    "difficulty": "Moyen",
+    "question": "Quelle carte complète la série si les figures alternent entre Valet et Dame ?",
+    "options": [
+        "Valet",
+        "Dame",
+        "Valet",
+        "Dame"
+    ],
+    "answer": "Valet",
+    "explanation": "Alternance Valet/Dame."
+},
+{
+    "id": "cartes_medium_010",
+    "domain": "Cartes",
+    "difficulty": "Moyen",
+    "question": "Complétez la série si les cartes suivent une suite géométrique ×2 (1, 2, 4, 8…).",
+    "options": [
+        "2♣",
+        "4♣",
+        "8♣",
+        "16♣"
+    ],
+    "answer": "8♣",
+    "explanation": "Suite géométrique ×2."
+},
+{
+    "id": "cartes_hard_011",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Quelle carte complète la série si les valeurs suivent la suite de Fibonacci ?",
+    "options": [
+        "1♠",
+        "2♠",
+        "3♠",
+        "5♠"
+    ],
+    "answer": "5♠",
+    "explanation": "Suite de Fibonacci."
+},
+{
+    "id": "cartes_hard_012",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les cartes alternent entre carré et cube (2, 4, 8, 16…).",
+    "options": [
+        "4♣",
+        "8♣",
+        "16♣",
+        "32♣"
+    ],
+    "answer": "16♣",
+    "explanation": "Alternance carré/cube."
+},
+{
+    "id": "cartes_hard_013",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Quelle carte complète la série si les couleurs suivent un ordre inversé ♣, ♦, ♥, ♠ ?",
+    "options": [
+        "♣",
+        "♦",
+        "♥",
+        "♠"
+    ],
+    "answer": "♠",
+    "explanation": "Cycle inversé des couleurs."
+},
+{
+    "id": "cartes_hard_014",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les cartes sont toutes des puissances de 2.",
+    "options": [
+        "2♠",
+        "4♠",
+        "8♠",
+        "16♠"
+    ],
+    "answer": "8♠",
+    "explanation": "Puissances de 2."
+},
+{
+    "id": "cartes_hard_015",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Quelle carte complète la série si les figures suivent Roi, Dame, Valet en ordre décroissant ?",
+    "options": [
+        "Roi",
+        "Dame",
+        "Valet",
+        "10"
+    ],
+    "answer": "10",
+    "explanation": "Suite décroissante des figures."
+},
+{
+    "id": "cartes_hard_016",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les cartes sont toutes des multiples de 5.",
+    "options": [
+        "5♠",
+        "10♠",
+        "15♠",
+        "20♠"
+    ],
+    "answer": "15♠",
+    "explanation": "Multiples de 5."
+},
+{
+    "id": "cartes_hard_017",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Quelle carte complète la série si les valeurs suivent une suite décroissante de -2 ?",
+    "options": [
+        "10♠",
+        "8♠",
+        "6♠",
+        "4♠"
+    ],
+    "answer": "6♠",
+    "explanation": "Suite décroissante -2."
+},
+{
+    "id": "cartes_hard_018",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Complétez la série si les cartes alternent entre As et Roi.",
+    "options": [
+        "As",
+        "Roi",
+        "As",
+        "Roi"
+    ],
+    "answer": "As",
+    "explanation": "Alternance As/Roi."
+},
+{
+    "id": "cartes_hard_019",
+    "domain": "Cartes",
+    "difficulty": "Difficile",
+    "question": "Quelle carte complète la série si les valeurs suivent une suite cubique (1, 8, 27…).",
+    "options": [
+        "1♣",
+        "8♣",
+        "27♣",
+        "64♣"
+    ],
+    "answer": "27♣",
+    "explanation": "Suite cubique."
+},
+{
+    "id": "intrus_easy_001",
+    "domain": "Intrus",
+    "difficulty": "Facile",
+    "question": "Parmi ces formes, laquelle est l’intrus ?",
+    "options": [
+        "Carré",
+        "Rectangle",
+        "Cercle",
+        "Losange"
+    ],
+    "answer": "Cercle",
+    "explanation": "Toutes les autres sont des quadrilatères."
+},
+{
+    "id": "intrus_easy_002",
+    "domain": "Intrus",
+    "difficulty": "Facile",
+    "question": "Parmi ces nombres, lequel est l’intrus ?",
+    "options": [
+        "2",
+        "4",
+        "6",
+        "9"
+    ],
+    "answer": "9",
+    "explanation": "Tous sauf 9 sont pairs."
+},
+{
+    "id": "intrus_easy_003",
+    "domain": "Intrus",
+    "difficulty": "Facile",
+    "question": "Parmi ces animaux, lequel est l’intrus ?",
+    "options": [
+        "Chien",
+        "Chat",
+        "Cheval",
+        "Carotte"
+    ],
+    "answer": "Carotte",
+    "explanation": "La carotte n’est pas un animal."
+},
+{
+    "id": "intrus_easy_004",
+    "domain": "Intrus",
+    "difficulty": "Facile",
+    "question": "Parmi ces couleurs, laquelle est l’intrus ?",
+    "options": [
+        "Rouge",
+        "Bleu",
+        "Vert",
+        "Lundi"
+    ],
+    "answer": "Lundi",
+    "explanation": "Lundi est un jour, pas une couleur."
+},
+{
+    "id": "intrus_easy_005",
+    "domain": "Intrus",
+    "difficulty": "Facile",
+    "question": "Parmi ces fruits, lequel est l’intrus ?",
+    "options": [
+        "Pomme",
+        "Banane",
+        "Orange",
+        "Tomate"
+    ],
+    "answer": "Tomate",
+    "explanation": "La tomate est un fruit botanique mais souvent classée comme légume."
+},
+{
+    "id": "intrus_medium_006",
+    "domain": "Intrus",
+    "difficulty": "Moyen",
+    "question": "Parmi ces figures géométriques, laquelle est l’intrus ?",
+    "options": [
+        "Triangle équilatéral",
+        "Triangle isocèle",
+        "Triangle scalène",
+        "Cercle"
+    ],
+    "answer": "Cercle",
+    "explanation": "Les autres sont des triangles."
+},
+{
+    "id": "intrus_medium_007",
+    "domain": "Intrus",
+    "difficulty": "Moyen",
+    "question": "Parmi ces mots, lequel est l’intrus ?",
+    "options": [
+        "Chaud",
+        "Froid",
+        "Tiède",
+        "Rapide"
+    ],
+    "answer": "Rapide",
+    "explanation": "Tous sauf 'Rapide' décrivent une température."
+},
+{
+    "id": "intrus_medium_008",
+    "domain": "Intrus",
+    "difficulty": "Moyen",
+    "question": "Parmi ces planètes, laquelle est l’intrus ?",
+    "options": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Soleil"
+    ],
+    "answer": "Soleil",
+    "explanation": "Le Soleil est une étoile, pas une planète."
+},
+{
+    "id": "intrus_medium_009",
+    "domain": "Intrus",
+    "difficulty": "Moyen",
+    "question": "Parmi ces objets, lequel est l’intrus ?",
+    "options": [
+        "Stylo",
+        "Crayon",
+        "Livre",
+        "Table"
+    ],
+    "answer": "Table",
+    "explanation": "Les autres sont des outils scolaires."
+},
+{
+    "id": "intrus_medium_010",
+    "domain": "Intrus",
+    "difficulty": "Moyen",
+    "question": "Parmi ces nombres, lequel est l’intrus ?",
+    "options": [
+        "3",
+        "5",
+        "7",
+        "8"
+    ],
+    "answer": "8",
+    "explanation": "Tous sauf 8 sont des nombres premiers."
+},
+{
+    "id": "intrus_hard_011",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces mots, lequel est l’intrus ?",
+    "options": [
+        "Chat",
+        "Chien",
+        "Lapin",
+        "Lait"
+    ],
+    "answer": "Lait",
+    "explanation": "Les autres sont des animaux."
+},
+{
+    "id": "intrus_hard_012",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces figures, laquelle est l’intrus ?",
+    "options": [
+        "Carré",
+        "Rectangle",
+        "Trapèze",
+        "Cercle"
+    ],
+    "answer": "Cercle",
+    "explanation": "Les autres sont des quadrilatères."
+},
+{
+    "id": "intrus_hard_013",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces mots, lequel est l’intrus ?",
+    "options": [
+        "Automne",
+        "Hiver",
+        "Printemps",
+        "Lundi"
+    ],
+    "answer": "Lundi",
+    "explanation": "Les autres sont des saisons."
+},
+{
+    "id": "intrus_hard_014",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces nombres, lequel est l’intrus ?",
+    "options": [
+        "10",
+        "20",
+        "30",
+        "33"
+    ],
+    "answer": "33",
+    "explanation": "Les autres sont des multiples de 10."
+},
+{
+    "id": "intrus_hard_015",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces objets, lequel est l’intrus ?",
+    "options": [
+        "Chaise",
+        "Table",
+        "Lit",
+        "Banane"
+    ],
+    "answer": "Banane",
+    "explanation": "Les autres sont des meubles."
+},
+{
+    "id": "intrus_hard_016",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces animaux, lequel est l’intrus ?",
+    "options": [
+        "Lion",
+        "Tigre",
+        "Panthère",
+        "Pomme"
+    ],
+    "answer": "Pomme",
+    "explanation": "La pomme n’est pas un animal."
+},
+{
+    "id": "intrus_hard_017",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces mots, lequel est l’intrus ?",
+    "options": [
+        "Paris",
+        "Londres",
+        "Rome",
+        "Pizza"
+    ],
+    "answer": "Pizza",
+    "explanation": "Les autres sont des capitales."
+},
+{
+    "id": "intrus_hard_018",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces nombres, lequel est l’intrus ?",
+    "options": [
+        "2",
+        "4",
+        "8",
+        "9"
+    ],
+    "answer": "9",
+    "explanation": "Les autres sont des puissances de 2."
+},
+{
+    "id": "intrus_hard_019",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces mots, lequel est l’intrus ?",
+    "options": [
+        "Do",
+        "Ré",
+        "Mi",
+        "Rouge"
+    ],
+    "answer": "Rouge",
+    "explanation": "Les autres sont des notes de musique."
+},
+{
+    "id": "intrus_hard_020",
+    "domain": "Intrus",
+    "difficulty": "Difficile",
+    "question": "Parmi ces objets, lequel est l’intrus ?",
+    "options": [
+        "Ordinateur",
+        "Téléphone",
+        "Clavier",
+        "Chien"
+    ],
+    "answer": "Chien",
+    "explanation": "Les autres sont des objets technologiques."
+},
+{
+    "id": "lognum_easy_001",
+    "domain": "Logique numérique",
+    "difficulty": "Facile",
+    "question": "Complétez la suite : 2, 4, 6, ?",
+    "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+    ],
+    "answer": "8",
+    "explanation": "Suite des nombres pairs (+2)."
+},
+{
+    "id": "lognum_easy_002",
+    "domain": "Logique numérique",
+    "difficulty": "Facile",
+    "question": "Complétez la suite : 1, 3, 5, ?",
+    "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+    ],
+    "answer": "7",
+    "explanation": "Suite des nombres impairs (+2)."
+},
+{
+    "id": "lognum_easy_003",
+    "domain": "Logique numérique",
+    "difficulty": "Facile",
+    "question": "Complétez la suite : 5, 10, 15, ?",
+    "options": [
+        "18",
+        "20",
+        "25",
+        "30"
+    ],
+    "answer": "20",
+    "explanation": "Multiples de 5."
+},
+{
+    "id": "lognum_easy_004",
+    "domain": "Logique numérique",
+    "difficulty": "Facile",
+    "question": "Complétez la suite : 2, 4, 8, ?",
+    "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+    ],
+    "answer": "16",
+    "explanation": "Puissances de 2."
+},
+{
+    "id": "lognum_easy_005",
+    "domain": "Logique numérique",
+    "difficulty": "Facile",
+    "question": "Complétez la suite : 1, 4, 9, ?",
+    "options": [
+        "12",
+        "15",
+        "16",
+        "20"
+    ],
+    "answer": "16",
+    "explanation": "Carrés parfaits."
+},
+{
+    "id": "lognum_medium_006",
+    "domain": "Logique numérique",
+    "difficulty": "Moyen",
+    "question": "Complétez la suite : 2, 3, 5, 8, ?",
+    "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+    ],
+    "answer": "13",
+    "explanation": "Suite de Fibonacci."
+},
+{
+    "id": "lognum_medium_007",
+    "domain": "Logique numérique",
+    "difficulty": "Moyen",
+    "question": "Complétez la suite : 10, 20, 40, ?",
+    "options": [
+        "60",
+        "70",
+        "80",
+        "100"
+    ],
+    "answer": "80",
+    "explanation": "Multiplication par 2."
+},
+{
+    "id": "lognum_medium_008",
+    "domain": "Logique numérique",
+    "difficulty": "Moyen",
+    "question": "Complétez la suite : 100, 90, 80, ?",
+    "options": [
+        "60",
+        "65",
+        "70",
+        "75"
+    ],
+    "answer": "70",
+    "explanation": "Suite décroissante -10."
+},
+{
+    "id": "lognum_medium_009",
+    "domain": "Logique numérique",
+    "difficulty": "Moyen",
+    "question": "Complétez la suite : 3, 6, 12, 24, ?",
+    "options": [
+        "36",
+        "48",
+        "50",
+        "60"
+    ],
+    "answer": "48",
+    "explanation": "Multiplication par 2."
+},
+{
+    "id": "lognum_medium_010",
+    "domain": "Logique numérique",
+    "difficulty": "Moyen",
+    "question": "Complétez la suite : 1, 2, 4, 7, 11, ?",
+    "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+    ],
+    "answer": "16",
+    "explanation": "Suite croissante avec +1, +2, +3, +4…"
+},
+{
+    "id": "lognum_hard_011",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 2, 5, 10, 17, ?",
+    "options": [
+        "24",
+        "25",
+        "26",
+        "27"
+    ],
+    "answer": "26",
+    "explanation": "Suite n² + 1 (1²+1=2, 2²+1=5, 3²+1=10…)."
+},
+{
+    "id": "lognum_hard_012",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 1, 2, 6, 24, ?",
+    "options": [
+        "60",
+        "120",
+        "150",
+        "200"
+    ],
+    "answer": "120",
+    "explanation": "Factorielle (1!, 2!, 3!, 4!, 5!)."
+},
+{
+    "id": "lognum_hard_013",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 11, 13, 17, 19, ?",
+    "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+    ],
+    "answer": "23",
+    "explanation": "Suite des nombres premiers."
+},
+{
+    "id": "lognum_hard_014",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 2, 6, 12, 20, ?",
+    "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+    ],
+    "answer": "30",
+    "explanation": "Suite n(n+1) (1×2=2, 2×3=6…)."
+},
+{
+    "id": "lognum_hard_015",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 1, 8, 27, 64, ?",
+    "options": [
+        "100",
+        "125",
+        "150",
+        "200"
+    ],
+    "answer": "125",
+    "explanation": "Cubes parfaits."
+},
+{
+    "id": "lognum_hard_016",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 2, 4, 12, 48, ?",
+    "options": [
+        "96",
+        "120",
+        "144",
+        "192"
+    ],
+    "answer": "192",
+    "explanation": "Multiplication par n (×1, ×2, ×3, ×4…)."
+},
+{
+    "id": "lognum_hard_017",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 1, 3, 9, 27, ?",
+    "options": [
+        "54",
+        "81",
+        "100",
+        "120"
+    ],
+    "answer": "81",
+    "explanation": "Puissances de 3."
+},
+{
+    "id": "lognum_hard_018",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 2, 3, 5, 9, 17, ?",
+    "options": [
+        "25",
+        "29",
+        "31",
+        "33"
+    ],
+    "answer": "33",
+    "explanation": "Suite double +1, +2, +4, +8, +16."
+},
+{
+    "id": "lognum_hard_019",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 4, 9, 19, 39, ?",
+    "options": [
+        "59",
+        "79",
+        "99",
+        "119"
+    ],
+    "answer": "79",
+    "explanation": "Suite ×2 -1."
+},
+{
+    "id": "lognum_hard_020",
+    "domain": "Logique numérique",
+    "difficulty": "Difficile",
+    "question": "Complétez la suite : 1, 2, 4, 8, 16, ?",
+    "options": [
+        "24",
+        "30",
+        "32",
+        "36"
+    ],
+    "answer": "32",
+    "explanation": "Puissances de 2."
+},
+{
+    "id": "series_easy_001",
+    "domain": "Séries",
+    "difficulty": "Facile",
+    "question": "Complétez la série : A, B, C, ?",
+    "options": [
+        "D",
+        "E",
+        "F",
+        "G"
+    ],
+    "answer": "D",
+    "explanation": "Suite alphabétique simple."
+},
+{
+    "id": "series_easy_002",
+    "domain": "Séries",
+    "difficulty": "Facile",
+    "question": "Complétez la série : 2, 4, 6, ?",
+    "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+    ],
+    "answer": "8",
+    "explanation": "Suite des nombres pairs."
+},
+{
+    "id": "series_easy_003",
+    "domain": "Séries",
+    "difficulty": "Facile",
+    "question": "Complétez la série : Lundi, Mardi, Mercredi, ?",
+    "options": [
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+    ],
+    "answer": "Jeudi",
+    "explanation": "Suite des jours de la semaine."
+},
+{
+    "id": "series_easy_004",
+    "domain": "Séries",
+    "difficulty": "Facile",
+    "question": "Complétez la série : 5, 10, 15, ?",
+    "options": [
+        "18",
+        "20",
+        "25",
+        "30"
+    ],
+    "answer": "20",
+    "explanation": "Multiples de 5."
+},
+{
+    "id": "series_easy_005",
+    "domain": "Séries",
+    "difficulty": "Facile",
+    "question": "Complétez la série : Janvier, Février, Mars, ?",
+    "options": [
+        "Avril",
+        "Mai",
+        "Juin",
+        "Juillet"
+    ],
+    "answer": "Avril",
+    "explanation": "Suite des mois de l’année."
+},
+{
+    "id": "series_medium_006",
+    "domain": "Séries",
+    "difficulty": "Moyen",
+    "question": "Complétez la série : 1, 2, 4, 8, ?",
+    "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+    ],
+    "answer": "16",
+    "explanation": "Puissances de 2."
+},
+{
+    "id": "series_medium_007",
+    "domain": "Séries",
+    "difficulty": "Moyen",
+    "question": "Complétez la série : A, C, E, G, ?",
+    "options": [
+        "H",
+        "I",
+        "J",
+        "K"
+    ],
+    "answer": "I",
+    "explanation": "Suite alphabétique avec saut de 2 lettres."
+},
+{
+    "id": "series_medium_008",
+    "domain": "Séries",
+    "difficulty": "Moyen",
+    "question": "Complétez la série : 2, 3, 5, 8, ?",
+    "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+    ],
+    "answer": "13",
+    "explanation": "Suite de Fibonacci."
+},
+{
+    "id": "series_medium_009",
+    "domain": "Séries",
+    "difficulty": "Moyen",
+    "question": "Complétez la série : Rouge, Bleu, Rouge, Bleu, ?",
+    "options": [
+        "Rouge",
+        "Bleu",
+        "Vert",
+        "Jaune"
+    ],
+    "answer": "Rouge",
+    "explanation": "Alternance de couleurs."
+},
+{
+    "id": "series_medium_010",
+    "domain": "Séries",
+    "difficulty": "Moyen",
+    "question": "Complétez la série : 100, 90, 80, ?",
+    "options": [
+        "60",
+        "65",
+        "70",
+        "75"
+    ],
+    "answer": "70",
+    "explanation": "Suite décroissante -10."
+},
+{
+    "id": "series_hard_011",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 1, 2, 6, 24, ?",
+    "options": [
+        "60",
+        "120",
+        "150",
+        "200"
+    ],
+    "answer": "120",
+    "explanation": "Suite factorielle."
+},
+{
+    "id": "series_hard_012",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 11, 13, 17, 19, ?",
+    "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+    ],
+    "answer": "23",
+    "explanation": "Suite des nombres premiers."
+},
+{
+    "id": "series_hard_013",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 2, 6, 12, 20, ?",
+    "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+    ],
+    "answer": "30",
+    "explanation": "Suite n(n+1)."
+},
+{
+    "id": "series_hard_014",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 1, 8, 27, 64, ?",
+    "options": [
+        "100",
+        "125",
+        "150",
+        "200"
+    ],
+    "answer": "125",
+    "explanation": "Cubes parfaits."
+},
+{
+    "id": "series_hard_015",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : A, Z, B, Y, C, ?",
+    "options": [
+        "X",
+        "W",
+        "V",
+        "U"
+    ],
+    "answer": "X",
+    "explanation": "Suite alternée début/fin de l’alphabet."
+},
+{
+    "id": "series_hard_016",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 2, 4, 12, 48, ?",
+    "options": [
+        "96",
+        "120",
+        "144",
+        "192"
+    ],
+    "answer": "192",
+    "explanation": "Multiplication par n (×1, ×2, ×3, ×4…)."
+},
+{
+    "id": "series_hard_017",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 1, 3, 9, 27, ?",
+    "options": [
+        "54",
+        "81",
+        "100",
+        "120"
+    ],
+    "answer": "81",
+    "explanation": "Puissances de 3."
+},
+{
+    "id": "series_hard_018",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 2, 3, 5, 9, 17, ?",
+    "options": [
+        "25",
+        "29",
+        "31",
+        "33"
+    ],
+    "answer": "33",
+    "explanation": "Suite double (+1, +2, +4, +8, +16)."
+},
+{
+    "id": "series_hard_019",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 4, 9, 19, 39, ?",
+    "options": [
+        "59",
+        "79",
+        "99",
+        "119"
+    ],
+    "answer": "79",
+    "explanation": "Suite ×2 -1."
+},
+{
+    "id": "series_hard_020",
+    "domain": "Séries",
+    "difficulty": "Difficile",
+    "question": "Complétez la série : 1, 2, 4, 8, 16, ?",
+    "options": [
+        "24",
+        "30",
+        "32",
+        "36"
+    ],
+    "answer": "32",
+    "explanation": "Puissances de 2."
+},
+{
+    "id": "attention_easy_001",
+    "domain": "Attention",
+    "difficulty": "Facile",
+    "question": "Repérez la lettre différente dans la série : A A A A B A A",
+    "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+    ],
+    "answer": "B",
+    "explanation": "Toutes les lettres sont A sauf une B."
+},
+{
+    "id": "attention_easy_002",
+    "domain": "Attention",
+    "difficulty": "Facile",
+    "question": "Dans la suite 1111, 1111, 1117, 1111, quel nombre est différent ?",
+    "options": [
+        "1111",
+        "1117",
+        "1110",
+        "1112"
+    ],
+    "answer": "1117",
+    "explanation": "Un seul nombre diffère."
+},
+{
+    "id": "attention_easy_003",
+    "domain": "Attention",
+    "difficulty": "Facile",
+    "question": "Parmi ces mots, lequel est écrit différemment : Maison, Maison, Mais0n, Maison",
+    "options": [
+        "Maison",
+        "Mais0n",
+        "Maisn",
+        "Mason"
+    ],
+    "answer": "Mais0n",
+    "explanation": "Le mot contient un zéro au lieu d’un o."
+},
+{
+    "id": "attention_easy_004",
+    "domain": "Attention",
+    "difficulty": "Facile",
+    "question": "Repérez le chiffre différent : 8 8 8 3 8 8",
+    "options": [
+        "8",
+        "3",
+        "9",
+        "7"
+    ],
+    "answer": "3",
+    "explanation": "Un seul chiffre diffère."
+},
+{
+    "id": "attention_easy_005",
+    "domain": "Attention",
+    "difficulty": "Facile",
+    "question": "Dans la série suivante, quel mot est différent : Chat, Chat, Chqt, Chat",
+    "options": [
+        "Chat",
+        "Chqt",
+        "Chut",
+        "Chot"
+    ],
+    "answer": "Chqt",
+    "explanation": "Le mot contient un q au lieu d’un a."
+},
+{
+    "id": "attention_medium_006",
+    "domain": "Attention",
+    "difficulty": "Moyen",
+    "question": "Repérez le nombre différent : 2345, 2345, 2346, 2345",
+    "options": [
+        "2345",
+        "2346",
+        "2347",
+        "2348"
+    ],
+    "answer": "2346",
+    "explanation": "Un seul nombre diffère."
+},
+{
+    "id": "attention_medium_007",
+    "domain": "Attention",
+    "difficulty": "Moyen",
+    "question": "Parmi ces suites, laquelle est différente : ABCD, ABCD, ABXD, ABCD",
+    "options": [
+        "ABCD",
+        "ABXD",
+        "ABCD",
+        "ABCD"
+    ],
+    "answer": "ABXD",
+    "explanation": "La troisième suite contient un X."
+},
+{
+    "id": "attention_medium_008",
+    "domain": "Attention",
+    "difficulty": "Moyen",
+    "question": "Repérez le mot différent : Soleil, Soleil, Soleli, Soleil",
+    "options": [
+        "Soleil",
+        "Soleli",
+        "Soliel",
+        "Solel"
+    ],
+    "answer": "Soleli",
+    "explanation": "Erreur d’orthographe."
+},
+{
+    "id": "attention_medium_009",
+    "domain": "Attention",
+    "difficulty": "Moyen",
+    "question": "Dans la série : 9999, 9999, 9999, 9990, quel est l’intrus ?",
+    "options": [
+        "9999",
+        "9990",
+        "9998",
+        "9997"
+    ],
+    "answer": "9990",
+    "explanation": "Un seul chiffre diffère."
+},
+{
+    "id": "attention_medium_010",
+    "domain": "Attention",
+    "difficulty": "Moyen",
+    "question": "Repérez la lettre différente : Z Z Z Z S Z Z",
+    "options": [
+        "Z",
+        "S",
+        "X",
+        "Y"
+    ],
+    "answer": "S",
+    "explanation": "Un seul caractère diffère."
+},
+{
+    "id": "attention_hard_011",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez le mot différent : Informatique, Informatique, Informqtique, Informatique",
+    "options": [
+        "Informatique",
+        "Informqtique",
+        "Informatiqe",
+        "Informatic"
+    ],
+    "answer": "Informqtique",
+    "explanation": "Le mot contient un q au lieu d’un a."
+},
+{
+    "id": "attention_hard_012",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Dans la série : 123456, 123456, 123466, 123456, quel est l’intrus ?",
+    "options": [
+        "123456",
+        "123466",
+        "123457",
+        "123458"
+    ],
+    "answer": "123466",
+    "explanation": "Un seul chiffre diffère."
+},
+{
+    "id": "attention_hard_013",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez le mot différent : Programmation, Programmation, Progrqmmation, Programmation",
+    "options": [
+        "Programmation",
+        "Progrqmmation",
+        "Programation",
+        "Progrmmation"
+    ],
+    "answer": "Progrqmmation",
+    "explanation": "Erreur subtile avec un q."
+},
+{
+    "id": "attention_hard_014",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Parmi ces nombres, lequel est l’intrus : 10101, 10101, 10111, 10101",
+    "options": [
+        "10101",
+        "10111",
+        "10110",
+        "10100"
+    ],
+    "answer": "10111",
+    "explanation": "Un seul nombre diffère."
+},
+{
+    "id": "attention_hard_015",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez la lettre différente : M M M W M M M",
+    "options": [
+        "M",
+        "W",
+        "N",
+        "V"
+    ],
+    "answer": "W",
+    "explanation": "Un seul caractère diffère."
+},
+{
+    "id": "attention_hard_016",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez le mot différent : Développement, Développement, Dévelopement, Développement",
+    "options": [
+        "Développement",
+        "Dévelopement",
+        "Developpement",
+        "Développent"
+    ],
+    "answer": "Dévelopement",
+    "explanation": "Erreur subtile d’orthographe."
+},
+{
+    "id": "attention_hard_017",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Dans la série : 55555, 55555, 55555, 55545, quel est l’intrus ?",
+    "options": [
+        "55555",
+        "55545",
+        "55554",
+        "55556"
+    ],
+    "answer": "55545",
+    "explanation": "Un seul chiffre diffère."
+},
+{
+    "id": "attention_hard_018",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez le mot différent : Concentration, Concentration, Concentartion, Concentration",
+    "options": [
+        "Concentration",
+        "Concentartion",
+        "Concentracion",
+        "Concentraion"
+    ],
+    "answer": "Concentartion",
+    "explanation": "Erreur subtile dans l’ordre des lettres."
+},
+{
+    "id": "attention_hard_019",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Parmi ces nombres, lequel est l’intrus : 88888, 88888, 88889, 88888",
+    "options": [
+        "88888",
+        "88889",
+        "88887",
+        "88886"
+    ],
+    "answer": "88889",
+    "explanation": "Un seul nombre diffère."
+},
+{
+    "id": "attention_hard_020",
+    "domain": "Attention",
+    "difficulty": "Difficile",
+    "question": "Repérez la lettre différente : O O O Q O O O",
+    "options": [
+        "O",
+        "Q",
+        "C",
+        "G"
+    ],
+    "answer": "Q",
+    "explanation": "Un seul caractère diffère."
+},
+{
+    "id": "organisation_easy_001",
+    "domain": "Organisation",
+    "difficulty": "Facile",
+    "question": "Classez ces nombres en ordre croissant : 3, 1, 4, 2",
+    "options": [
+        "1,2,3,4",
+        "4,3,2,1",
+        "2,1,4,3",
+        "3,4,1,2"
+    ],
+    "answer": "1,2,3,4",
+    "explanation": "Ordre croissant simple."
+},
+{
+    "id": "organisation_easy_002",
+    "domain": "Organisation",
+    "difficulty": "Facile",
+    "question": "Classez ces jours en ordre chronologique : Mercredi, Lundi, Mardi",
+    "options": [
+        "Lundi, Mardi, Mercredi",
+        "Mardi, Lundi, Mercredi",
+        "Mercredi, Mardi, Lundi",
+        "Mardi, Mercredi, Lundi"
+    ],
+    "answer": "Lundi, Mardi, Mercredi",
+    "explanation": "Ordre des jours de la semaine."
+},
+{
+    "id": "organisation_easy_003",
+    "domain": "Organisation",
+    "difficulty": "Facile",
+    "question": "Classez ces mois en ordre : Juin, Avril, Mai",
+    "options": [
+        "Avril, Mai, Juin",
+        "Mai, Juin, Avril",
+        "Juin, Avril, Mai",
+        "Avril, Juin, Mai"
+    ],
+    "answer": "Avril, Mai, Juin",
+    "explanation": "Ordre des mois."
+},
+{
+    "id": "organisation_easy_004",
+    "domain": "Organisation",
+    "difficulty": "Facile",
+    "question": "Classez ces lettres en ordre alphabétique : D, B, A, C",
+    "options": [
+        "A,B,C,D",
+        "D,C,B,A",
+        "B,A,D,C",
+        "C,D,A,B"
+    ],
+    "answer": "A,B,C,D",
+    "explanation": "Ordre alphabétique."
+},
+{
+    "id": "organisation_easy_005",
+    "domain": "Organisation",
+    "difficulty": "Facile",
+    "question": "Classez ces formes par nombre de côtés : Carré, Triangle, Pentagone",
+    "options": [
+        "Triangle, Carré, Pentagone",
+        "Carré, Triangle, Pentagone",
+        "Pentagone, Carré, Triangle",
+        "Triangle, Pentagone, Carré"
+    ],
+    "answer": "Triangle, Carré, Pentagone",
+    "explanation": "3, 4, puis 5 côtés."
+},
+{
+    "id": "organisation_medium_006",
+    "domain": "Organisation",
+    "difficulty": "Moyen",
+    "question": "Classez ces nombres en ordre décroissant : 12, 5, 20, 8",
+    "options": [
+        "20,12,8,5",
+        "5,8,12,20",
+        "12,20,8,5",
+        "8,5,20,12"
+    ],
+    "answer": "20,12,8,5",
+    "explanation": "Ordre décroissant."
+},
+{
+    "id": "organisation_medium_007",
+    "domain": "Organisation",
+    "difficulty": "Moyen",
+    "question": "Classez ces mots par ordre alphabétique : Chat, Chien, Cheval",
+    "options": [
+        "Chat, Cheval, Chien",
+        "Chien, Chat, Cheval",
+        "Cheval, Chat, Chien",
+        "Chat, Chien, Cheval"
+    ],
+    "answer": "Chat, Cheval, Chien",
+    "explanation": "Ordre alphabétique."
+},
+{
+    "id": "organisation_medium_008",
+    "domain": "Organisation",
+    "difficulty": "Moyen",
+    "question": "Classez ces nombres selon leur parité : 2, 5, 8, 7",
+    "options": [
+        "Pairs:2,8 / Impairs:5,7",
+        "Impairs:2,8 / Pairs:5,7",
+        "Pairs:5,7 / Impairs:2,8",
+        "Tous pairs"
+    ],
+    "answer": "Pairs:2,8 / Impairs:5,7",
+    "explanation": "Classification par parité."
+},
+{
+    "id": "organisation_medium_009",
+    "domain": "Organisation",
+    "difficulty": "Moyen",
+    "question": "Classez ces pays par ordre alphabétique : Bénin, Algérie, Cameroun",
+    "options": [
+        "Algérie, Bénin, Cameroun",
+        "Bénin, Cameroun, Algérie",
+        "Cameroun, Algérie, Bénin",
+        "Algérie, Cameroun, Bénin"
+    ],
+    "answer": "Algérie, Bénin, Cameroun",
+    "explanation": "Ordre alphabétique."
+},
+{
+    "id": "organisation_medium_010",
+    "domain": "Organisation",
+    "difficulty": "Moyen",
+    "question": "Classez ces nombres par ordre de grandeur : 0.5, 2.3, 1.1, 3.0",
+    "options": [
+        "0.5,1.1,2.3,3.0",
+        "3.0,2.3,1.1,0.5",
+        "1.1,0.5,3.0,2.3",
+        "2.3,0.5,1.1,3.0"
+    ],
+    "answer": "0.5,1.1,2.3,3.0",
+    "explanation": "Ordre croissant des décimaux."
+},
+{
+    "id": "organisation_hard_011",
+    "domain": "Organisation",
+    "difficulty": "Difficile",
+    "question": "Classez ces nombres selon leur divisibilité par 3 : 9, 14, 21, 25",
+    "options": [
+        "Divisible:9,21 / Non divisible:14,25",
+        "Divisible:14,25 / Non divisible:9,21",
+        "Tous divisibles",
+        "Tous non divisibles"
+    ],
+    "answer": "Divisible:9,21 / Non divisible:14,25",
+    "explanation": "Classification par divisibilité."
+},
+{
+    "id": "organisation_hard_012",
+    "domain": "Organisation",
+    "difficulty": "Difficile",
+    "question": "Classez ces mots par nombre de lettres : Soleil, Lune, Étoile",
+    "options": [
+        "Lune, Soleil, Étoile",
+        "Étoile, Lune, Soleil",
+        "Soleil, Étoile, Lune",
+        "Lune, Étoile, Soleil"
+    ],
+    "answer": "Lune, Étoile, Soleil",
+    "explanation": "4, 6, puis 6 lettres (ordre croissant)."
+},
+{
+    "id": "organisation_hard_013",
+    "domain": "Organisation",
+    "difficulty": "Difficile",
+    "question": "Classez ces nombres selon leur nature : 2, 3, 4, 5",
+    "options": [
+        "Premiers:2,3,5 / Non premiers:4",
+        "Premiers:4 / Non premiers:2,3,5",
+        "Tous premiers",
+        "Tous non premiers"
+    ],
+    "answer": "Premiers:2,3,5 / Non premiers:4",
+    "explanation": "Classification par nombres premiers."
+},
+{
+    "id": "organisation_hard_014",
+    "domain": "Organisation",
+    "difficulty": "Difficile",
+    "question": "Classez ces mots par ordre alphabétique inversé : Arbre, Maison, Voiture",
+    "options": [
+        "Voiture, Maison, Arbre",
+        "Arbre, Maison, Voiture",
+        "Maison, Voiture, Arbre",
+        "Maison, Arbre, Voiture"
+    ],
+    "answer": "Voiture, Maison, Arbre",
+    "explanation": "Ordre alphabétique inversé."
+},
+{
+    "id": "organisation_hard_015",
+    "domain": "Organisation",
+    "difficulty": "Difficile",
+    "question": "Classez ces nombres selon leur parité et grandeur : 12, 7, 4, 9",
+    "options": [
+        "Pairs:4,12 / Impairs:7,9",
+        "Impairs:4,12 / Pairs:7,9",
+        "Tous pairs",
+        "Tous impairs"
+    ],
+    "answer": "Pairs:4,12 / Impairs:7,9",
+    "explanation": "Classification par parité et grandeur."
+}
